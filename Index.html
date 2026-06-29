@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>The Morning Menu</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="titleBox">
+        <h1 class="titleMsg"><strong>Good Morning!</strong></h1>
+    </div>
+
+    <div id="chatArea_box">
+        <div id="chatArea">
+            <textarea id="userOutput" class="userHeight" readonly></textarea>
+            <div class="hidden" id="load"></div>
+            <textarea id="AIsOutput" class="AiHeight" readonly></textarea>
+        </div>
+    </div> 
+
+    <div id="textbox_box">
+        <div id="textbox">
+            <textarea id="input" placeholder="What's on today?"></textarea>
+            <button id="btn" onclick="getValue()">Send</button>
+        </div>
+    </div>
+
+
+
+    <script src="script.js"></script>
+    <script src="auto Height.js"></script>
+    <script src="loader.js"></script>
+</body>
+
+</html>
